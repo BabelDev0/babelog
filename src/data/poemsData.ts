@@ -39,6 +39,10 @@ const poems = [
         title: "Fruscìo",
         path: "/babelog/poems/fruscio",
     },
+    {
+        title: "Pace",
+        path: "/babelog/poems/pace",
+    },
 ]
 
 export default poems;
