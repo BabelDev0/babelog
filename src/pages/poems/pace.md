@@ -76,7 +76,6 @@ perché il mio cor, fedele alla sua pena,
 ancor credea che solo nel tormento
 fosse degno d'esistere.
 Rimasto solo innanzi alla figura
-che respirava intatta sulla tela,
 vidi che ogni suo lume,
 ogni grazia vivente era di lei.
 E allor conobbi il seme
